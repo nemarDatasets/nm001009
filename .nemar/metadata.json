@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Binbin Jia": {
+      "orcid": "0000-0002-4778-1348"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.25560594",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0303983",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001009",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001009",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "28.70 MB (93 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This fNIRS dataset records cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction. It is a BIDS-formatted version of data originally deposited on figshare and accompanies a PLOS ONE article. The dataset supports study of the cortical hemodynamic effects of blood flow restriction training.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "blood flow restriction"
+    },
+    {
+      "term": "Resistance Training",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055070"
+    },
+    {
+      "term": "Cerebral Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002540"
+    }
+  ],
+  "source_hash": "cbb4e09877594d389678399cc3db470300a79f39b9eb23cbca2f746168643afc"
+}
