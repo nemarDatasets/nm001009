@@ -1,0 +1,24 @@
+{
+  "Name": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Binbin Jia"
+  ],
+  "EthicsApprovals": [
+    "Written informed consent was obtained from all participants before the study, and ethical approval for this experiment was granted by the Ethics Committee of Wuhan Sports University (Approval No. (europepmc:PMC11115316)"
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/_b_Data_of_b_b_Cerebral_cortex_activation_and_functional_connectivity_during_low-load_resistance_training_with_blood_flow_restriction_An_fNIRS_study_b_/25560594/1",
+    "https://doi.org/10.1371/journal.pone.0303983"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/_b_Data_of_b_b_Cerebral_cortex_activation_and_functional_connectivity_during_low-load_resistance_training_with_blood_flow_restriction_An_fNIRS_study_b_/25560594/1",
+      "DOI": "doi:10.6084/m9.figshare.25560594"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
