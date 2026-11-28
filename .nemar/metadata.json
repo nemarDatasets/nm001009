@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
-  "description": "This derivative fNIRS dataset contains block-averaged haemodynamic responses (HbO, HbR, HbT) from 23 participants during low-load resistance training with blood flow restriction. It supports investigation of cerebral cortex activation and functional connectivity across 22 channels. The data are Homer HRF exports of about 17 s per condition, converted to SNIRF with BIDS sidecars, and are not continuous raw recordings.",
+  "description": "Block-averaged haemodynamic responses (HbO, HbR, HbT) from 23 participants recorded with fNIRS during low-load resistance training with blood flow restriction. The derivative dataset converts the original authors' Homer HRF exports of about 17 s per condition to SNIRF with BIDS sidecars. It supports analysis of cerebral cortex activation and functional connectivity during this form of training.",
+  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm, 10.2 Hz sampling, 8 sources and 7 detectors forming 22 channels). The authors' block-averaged Homer HRF exports were converted to SNIRF without filtering, averaging, baseline correction or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -68,6 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm wavelengths, 10.2 Hz sampling rate) using 8 sources and 7 detectors forming 22 channels. The original authors exported block-averaged haemodynamic responses as Homer HRF text files, which were converted to SNIRF without filtering, averaging, baseline correction or rescaling.",
-  "source_hash": "d97e6215a84e58153415b93e2325ddd21553fdecc08215876605dcdc5d0dc80f"
+  "source_hash": "a9824f66b2779a8c9f2dfe74ad3bc2bda4c50b45b2b227aed01578188932354e"
 }
