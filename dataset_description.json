@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.1.1",
+  "Version": "1.1.2",
   "Authors": [
     "Binbin Jia"
   ],
@@ -17,7 +17,7 @@
   "SourceDatasets": [
     {
       "URL": "https://figshare.com/articles/dataset/_b_Data_of_b_b_Cerebral_cortex_activation_and_functional_connectivity_during_low-load_resistance_training_with_blood_flow_restriction_An_fNIRS_study_b_/25560594/1",
-      "DOI": "doi:10.6084/m9.figshare.25560594"
+      "DOI": "10.6084/m9.figshare.25560594"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",

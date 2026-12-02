@@ -18,6 +18,11 @@ The source record offers only these processed responses; the raw continuous reco
 ## Conversion done for NEMAR
 Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling.
 
+
+## Citation and contact
+
+Binbin Jia. "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study". https://figshare.com/articles/dataset/_b_Data_of_b_b_Cerebral_cortex_activation_and_functional_connectivity_during_low-load_resistance_training_with_blood_flow_restriction_An_fNIRS_study_b_/25560594/1. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and licence
 - Source record: https://figshare.com/articles/dataset/_b_Data_of_b_b_Cerebral_cortex_activation_and_functional_connectivity_during_low-load_resistance_training_with_blood_flow_restriction_An_fNIRS_study_b_/25560594/1 (doi:10.6084/m9.figshare.25560594), licence CC-BY-4.0.
 - Record creators: Binbin Jia.
@@ -30,3 +35,12 @@ Written informed consent was obtained from all participants before the study, an
 - HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. HbT is in a second data block of the same file (`/nirs/data2`) with the same time vector, because MNE-Python has no channel type for it and reads `/nirs/data1` only. No value was changed.
 - Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
 - All 92 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Written informed consent was obtained from all participants before the study, and ethical approval for this experiment was granted by the Ethics Committee of Wuhan Sports University (Approval No. 2023050). (europepmc:PMC11115316 (doi:10.1371/journal.pone.0303983)).
+
+## At a glance
+
+- 23 participant(s); 92 SNIRF recording(s); task(s): nirs; sampling 10.2041 Hz (conversion is signal-identical; details in Conversion below).
