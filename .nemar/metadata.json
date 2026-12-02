@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
-  "description": "Block-averaged haemodynamic responses (HbO, HbR, HbT) from 23 participants recorded with fNIRS during low-load resistance training with blood flow restriction. The derivative dataset converts the original authors' Homer HRF exports of about 17 s per condition to SNIRF with BIDS sidecars. It supports analysis of cerebral cortex activation and functional connectivity during this form of training.",
-  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm, 10.2 Hz sampling, 8 sources and 7 detectors forming 22 channels). The authors' block-averaged Homer HRF exports were converted to SNIRF without filtering, averaging, baseline correction or rescaling.",
+  "description": "This derivative dataset contains block-averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 23 participants recorded with functional near-infrared spectroscopy (fNIRS) during low-load resistance training with blood flow restriction. It supports analysis of cerebral cortex activation and functional connectivity across 22 source-detector channels. The data are a BIDS/SNIRF conversion of the authors' processed Homer HRF exports of about 17 s per condition, not continuous recordings.",
+  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm) with 8 sources and 7 detectors forming 22 channels, sampled at 10.2 Hz. The authors exported block-averaged haemodynamic responses as Homer HRF text files, which were converted to SNIRF with BIDS sidecars without filtering, averaging, baseline correction or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -61,7 +61,7 @@
     "nirs"
   ],
   "sizes": [
-    "28.70 MB (93 files)"
+    "50.07 MB (185 files)"
   ],
   "formats": [
     ".json",
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a9824f66b2779a8c9f2dfe74ad3bc2bda4c50b45b2b227aed01578188932354e"
+  "source_hash": "60e3d9ff00b5481fc33b3623af884fff4999aa25fe599f67ff49b1e79e30266a"
 }
