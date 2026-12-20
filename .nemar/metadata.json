@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
-  "description": "This derivative dataset contains block-averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 23 participants recorded with functional near-infrared spectroscopy (fNIRS) during low-load resistance training with blood flow restriction. It supports analysis of cerebral cortex activation and functional connectivity across 22 source-detector channels. The data are a BIDS/SNIRF conversion of the authors' processed Homer HRF exports of about 17 s per condition, not continuous recordings.",
-  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm) with 8 sources and 7 detectors forming 22 channels, sampled at 10.2 Hz. The authors exported block-averaged haemodynamic responses as Homer HRF text files, which were converted to SNIRF with BIDS sidecars without filtering, averaging, baseline correction or rescaling.",
+  "description": "This dataset provides block-averaged haemodynamic responses (HbO, HbR, HbT) from 23 participants recorded with functional near-infrared spectroscopy during low-load resistance training with blood flow restriction. It is a BIDS/SNIRF conversion of the authors' processed Homer HRF exports of about 17 s per condition, and does not include continuous raw recordings. The data support analysis of cerebral cortex activation and functional connectivity under blood flow restriction.",
+  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm wavelengths, 10.2 Hz sampling rate) with 8 sources and 7 detectors forming 22 channels. Block-averaged haemodynamic responses were exported by the original authors as Homer HRF text files and converted to SNIRF with BIDS sidecars, without filtering, averaging, baseline correction or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -69,5 +69,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "60e3d9ff00b5481fc33b3623af884fff4999aa25fe599f67ff49b1e79e30266a"
+  "source_hash": "eb0169d6c0b2cb68d72511a053671a6a796b096276f83f79b012481f78b0cd85"
 }
