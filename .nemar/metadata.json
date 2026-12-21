@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
-  "description": "This dataset provides block-averaged haemodynamic responses (HbO, HbR, HbT) from 23 participants recorded with functional near-infrared spectroscopy during low-load resistance training with blood flow restriction. It is a BIDS/SNIRF conversion of the authors' processed Homer HRF exports of about 17 s per condition, and does not include continuous raw recordings. The data support analysis of cerebral cortex activation and functional connectivity under blood flow restriction.",
-  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm wavelengths, 10.2 Hz sampling rate) with 8 sources and 7 detectors forming 22 channels. Block-averaged haemodynamic responses were exported by the original authors as Homer HRF text files and converted to SNIRF with BIDS sidecars, without filtering, averaging, baseline correction or rescaling.",
+  "description": "Block-averaged haemodynamic responses (HbO, HbR, HbT) from 23 participants performing low-load resistance training with blood flow restriction, recorded with functional near-infrared spectroscopy (fNIRS). The dataset is a BIDS/SNIRF conversion of the authors' processed Homer HRF exports and does not include raw continuous recordings. It supports analysis of cerebral cortex activation and functional connectivity during blood flow restriction exercise.",
+  "methods_description": "Data were recorded with a NIRx-Sport2 continuous-wave system (760 and 850 nm, 10.2 Hz sampling rate) with 8 sources and 7 detectors forming 22 channels. Each file holds an averaged response of about 17 s per condition, exported from Homer and converted to SNIRF without filtering, averaging, baseline correction or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -53,6 +53,11 @@
       "identifier": "https://nemar.org/dataset/nm001009",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.25560594.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -69,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "eb0169d6c0b2cb68d72511a053671a6a796b096276f83f79b012481f78b0cd85"
+  "source_hash": "29effff047995a152b0e19c8192dd2e27960ed50ecb953d6009676f4332835d5"
 }
