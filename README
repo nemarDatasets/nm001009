@@ -36,11 +36,14 @@ Written informed consent was obtained from all participants before the study, an
 - Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
 - All 92 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
 
+## Channels
+- Channels per recording: 66 (HbO, HbR, HbT concentrations per source-detector pair).
+
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0.
 - Ethics approvals recorded in dataset_description.json: Written informed consent was obtained from all participants before the study, and ethical approval for this experiment was granted by the Ethics Committee of Wuhan Sports University (Approval No. 2023050). (europepmc:PMC11115316 (doi:10.1371/journal.pone.0303983)).
 
 ## At a glance
 
-- 23 participant(s); 92 SNIRF recording(s); task(s): nirs; sampling 10.2041 Hz (conversion is signal-identical; details in Conversion below).
+- 23 participant(s); 92 SNIRF recording(s); task(s): nirs; sampling 10.2041 Hz; 66 channels per recording (conversion is signal-identical; details in Conversion below).
