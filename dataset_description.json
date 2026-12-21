@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.1.2",
+  "Version": "1.1.3",
   "Authors": [
     "Binbin Jia"
   ],
@@ -28,7 +28,7 @@
       "Description": "Block-averaged haemodynamic responses exported by the original authors as Homer HRF text files (the figshare record calls them \"raw fNIRS data\"; they are averaged responses of about 17 s)."
     },
     {
-      "Name": "nemar-digestion-framework",
+      "Name": "BIDS-NIRS SNIRF converter",
       "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
     }
   ]

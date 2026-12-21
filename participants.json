@@ -1,0 +1,41 @@
+{
+  "participant_id": {
+    "Description": "Unique BIDS participant identifier corresponding to the upstream participant folder (sub-01..sub-04, sub-06..sub-24; sub-05 is absent from the public Figshare v1 release)"
+  },
+  "DLPFC_11": {
+    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 11, from the upstream participant summary table"
+  },
+  "DLPFC_12": {
+    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 12, from the upstream participant summary table"
+  },
+  "DLPFC_13": {
+    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 13, from the upstream participant summary table"
+  },
+  "DLPFC_14": {
+    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 14, from the upstream participant summary table"
+  },
+  "M1_11": {
+    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 11, from the upstream participant summary table"
+  },
+  "M1_12": {
+    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 12, from the upstream participant summary table"
+  },
+  "M1_13": {
+    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 13, from the upstream participant summary table"
+  },
+  "M1_14": {
+    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 14, from the upstream participant summary table"
+  },
+  "PMC_SMA_11": {
+    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 11, from the upstream participant summary table"
+  },
+  "PMC_SMA_12": {
+    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 12, from the upstream participant summary table"
+  },
+  "PMC_SMA_13": {
+    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 13, from the upstream participant summary table"
+  },
+  "PMC_SMA_14": {
+    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 14, from the upstream participant summary table"
+  }
+}
