@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
-  "description": "Block-averaged haemodynamic responses (HbO, HbR, HbT) from 23 participants performing low-load resistance training with blood flow restriction, recorded with functional near-infrared spectroscopy (fNIRS). The dataset is a BIDS/SNIRF conversion of the authors' processed Homer HRF exports and does not include raw continuous recordings. It supports analysis of cerebral cortex activation and functional connectivity during blood flow restriction exercise.",
-  "methods_description": "Data were recorded with a NIRx-Sport2 continuous-wave system (760 and 850 nm, 10.2 Hz sampling rate) with 8 sources and 7 detectors forming 22 channels. Each file holds an averaged response of about 17 s per condition, exported from Homer and converted to SNIRF without filtering, averaging, baseline correction or rescaling.",
+  "description": "This derivative dataset provides block-averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 23 participants recorded with fNIRS during low-load resistance training with blood flow restriction. It is a BIDS/SNIRF conversion of the authors' processed Homer HRF exports, and contains averaged responses of about 17 s per condition rather than continuous raw recordings. The data support investigation of cerebral cortex activation and functional connectivity under blood flow restriction.",
+  "methods_description": "Data were recorded with an NIRx-Sport2 continuous-wave system (760 and 850 nm, 10.2 Hz sampling rate) with 8 sources and 7 detectors forming 22 channels. The authors' block-averaged Homer HRF exports were converted to SNIRF with BIDS sidecars, with no filtering, averaging, baseline correction or rescaling applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "29effff047995a152b0e19c8192dd2e27960ed50ecb953d6009676f4332835d5"
+  "source_hash": "c2cf43224651147613fac74b02a112b9cc6db269424eba27d563584763eb781d"
 }
