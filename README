@@ -47,6 +47,7 @@ Written informed consent was obtained from all participants before the study, an
 ## Directory layout
 ```text
 .bidsignore
+.gitattributes
 .github/
   workflows/
 .gitignore
@@ -66,13 +67,13 @@ derivatives/
     summary.json
 sub-01..sub-04/, sub-06..sub-24/ (23 participants; sub-05 absent in upstream release)
   nirs/
+    sub-*_coordsystem.json
+    sub-*_optodes.tsv
     sub-*_task-nirs_run-01..04_channels.tsv
-    sub-*_task-nirs_run-01..04_coordsystem.json
     sub-*_task-nirs_run-01..04_events.json
     sub-*_task-nirs_run-01..04_events.tsv
     sub-*_task-nirs_run-01..04_nirs.json
     sub-*_task-nirs_run-01..04_nirs.snirf
-    sub-*_task-nirs_run-01..04_optodes.tsv
 ```
 
 ## At a glance

@@ -1,3 +1,6 @@
+1.1.4	2026-12-22
+  - Corrected README Directory layout subject-level paths (sub-*_coordsystem.json, sub-*_optodes.tsv) and listed .gitattributes.
+
 1.1.3	2026-12-21
   - Added official CC-BY-4.0 LICENSE file and participants.json sidecar describing all 12 region/condition summary columns.
   - Updated README to distinguish the 23-participant public Figshare v1 release (sub-01..sub-04, sub-06..sub-24; sub-05 omitted upstream) from the 24-participant study enrollment, pinned doi:10.6084/m9.figshare.25560594.v1, specified 66 channels per recording (22 NIRSCWHBO + 22 NIRSCWHBR + 22 MISC), and added Directory layout.
