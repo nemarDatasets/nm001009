@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data of Cerebral cortex activation and functional connectivity during low-load resistance training with blood flow restriction: An fNIRS study",
-  "description": "A BIDS-formatted derivative dataset of block-averaged haemodynamic responses recorded with functional near-infrared spectroscopy (fNIRS) during low-load resistance training with blood flow restriction. It contains about 17 s averaged HbO, HbR and HbT responses for 22 channels across four conditions in 23 participants, converted to SNIRF from the original authors' Homer HRF exports. The data support analyses of cerebral cortex activation and functional connectivity.",
-  "methods_description": "Data were acquired with an NIRx-Sport2 continuous-wave system (760 and 850 nm, 10.2 Hz sampling rate, 8 sources and 7 detectors forming 22 channels). The authors' block-averaged Homer HRF exports were converted to SNIRF with BIDS sidecars, without filtering, averaging, baseline correction or rescaling.",
+  "description": "A BIDS-formatted derivative dataset of block-averaged haemodynamic responses recorded with functional near-infrared spectroscopy (fNIRS) during low-load resistance training with blood flow restriction. It contains HbO, HbR and HbT responses of 23 participants across four conditions, covering 22 channels over the cerebral cortex. The data are a signal-identical SNIRF conversion of the public Figshare release and support analyses of cortical activation and functional connectivity.",
+  "methods_description": "Data were acquired with a continuous-wave NIRx-Sport2 system (760 and 850 nm, 10.2 Hz sampling rate) with 8 sources and 7 detectors forming 22 channels. The authors' Homer HRF block-averaged exports (about 17 s per condition) were converted to SNIRF with BIDS sidecars, without filtering, averaging, baseline correction or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,21 +16,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
-      "term": "Resistance Training",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D055070"
-    },
-    {
       "term": "blood flow restriction"
+    },
+    {
+      "term": "resistance training"
     },
     {
       "term": "functional connectivity"
     },
     {
-      "term": "cerebral cortex activation"
+      "term": "Cerebral Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002540"
+    },
+    {
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -69,10 +69,12 @@
     "50.07 MB (185 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "237eaebe611de928f1f684fd512cba9e621692a2caa276deb6cf797206ba97fc"
+  "source_hash": "3085ca5ca6d92dad4f457b250c191d35e6b6220fc2d38228fff288e36b020adf"
 }
