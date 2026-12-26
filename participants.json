@@ -1,41 +1,41 @@
 {
   "participant_id": {
-    "Description": "Unique BIDS participant identifier corresponding to the upstream participant folder (sub-01..sub-04, sub-06..sub-24; sub-05 is absent from the public Figshare v1 release)"
+    "Description": "Unique BIDS participant identifier; the number is the participant number in the source file name (01-04, 06-24; the file numbered 05 was not converted)"
   },
   "DLPFC_11": {
-    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 11, from the upstream participant summary table"
+    "Description": "HbO value for dorsolateral prefrontal cortex (DLPFC), condition 11, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "DLPFC_12": {
-    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 12, from the upstream participant summary table"
+    "Description": "HbO value for dorsolateral prefrontal cortex (DLPFC), condition 12, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "DLPFC_13": {
-    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 13, from the upstream participant summary table"
+    "Description": "HbO value for dorsolateral prefrontal cortex (DLPFC), condition 13, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "DLPFC_14": {
-    "Description": "Block-averaged hemodynamic response summary metric for dorsolateral prefrontal cortex (DLPFC), condition 14, from the upstream participant summary table"
+    "Description": "HbO value for dorsolateral prefrontal cortex (DLPFC), condition 14, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "M1_11": {
-    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 11, from the upstream participant summary table"
+    "Description": "HbO value for primary motor cortex (M1), condition 11, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "M1_12": {
-    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 12, from the upstream participant summary table"
+    "Description": "HbO value for primary motor cortex (M1), condition 12, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "M1_13": {
-    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 13, from the upstream participant summary table"
+    "Description": "HbO value for primary motor cortex (M1), condition 13, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "M1_14": {
-    "Description": "Block-averaged hemodynamic response summary metric for primary motor cortex (M1), condition 14, from the upstream participant summary table"
+    "Description": "HbO value for primary motor cortex (M1), condition 14, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "PMC_SMA_11": {
-    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 11, from the upstream participant summary table"
+    "Description": "HbO value for premotor and supplementary motor area (PMC/SMA), condition 11, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "PMC_SMA_12": {
-    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 12, from the upstream participant summary table"
+    "Description": "HbO value for premotor and supplementary motor area (PMC/SMA), condition 12, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "PMC_SMA_13": {
-    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 13, from the upstream participant summary table"
+    "Description": "HbO value for premotor and supplementary motor area (PMC/SMA), condition 13, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   },
   "PMC_SMA_14": {
-    "Description": "Block-averaged hemodynamic response summary metric for premotor and supplementary motor area (PMC/SMA), condition 14, from the upstream participant summary table"
+    "Description": "HbO value for premotor and supplementary motor area (PMC/SMA), condition 14, as given in the release table jasp_data_hbo_final_4mainchannel_max.csv; n/a where the table has no row for the participant"
   }
 }

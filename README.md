@@ -5,19 +5,23 @@
 ## What this dataset is
 This is a DERIVATIVE dataset. It does not contain raw continuous fNIRS recordings. Each `*_nirs.snirf` file holds the block-averaged haemodynamic response of one participant for one condition (Homer HRF text export).
 
-The public Figshare release (`doi:10.6084/m9.figshare.25560594.v1`, version 1) provides data for **23 participant folders** (`sub-01` through `sub-04` and `sub-06` through `sub-24`; `sub-05` is not included in the public Figshare v1 archive), whereas the associated paper (`doi:10.1371/journal.pone.0303983`) describes 24 enrolled study participants. This BIDS deposit directly converts all 23 participants present in the public Figshare v1 release.
+The public Figshare release (`doi:10.6084/m9.figshare.25560594.v1`, version 1) holds 24 per-participant text files, numbered 01 to 24, although its description says 23 subjects. This BIDS deposit converts 23 of them (`sub-01` through `sub-04` and `sub-06` through `sub-24`). The file numbered 05 is in the release but was **not converted**: its layout differs from the other 23 (696 data rows of one time column and 66 value columns, with no condition row), so its rows are not labelled by condition. The associated paper (`doi:10.1371/journal.pone.0303983`) describes 24 participants.
 
 The figshare record describes its content as "raw fNIRS data of 23 subjects, and R code for visualization, as well as raw data to do statistical tests in JASP". The per-participant text files are nevertheless Homer HRF exports of about 17 s per condition, not continuous recordings. Acquisition per the paper (`doi:10.1371/journal.pone.0303983`): "The NIRx-Sport2 (continuous wave) with wavelengths 760 and 850 nm was used to record changes in cortical HbO at a sampling rate of 10.2 Hz. This system has 8 light sources and 7 detectors, which form 22 channels".
 
 The source record offers only these processed responses; the raw continuous recordings are not part of it.
 
 ## Contents
-- **Subjects:** 23 participants (`sub-01..sub-04`, `sub-06..sub-24`; `sub-05` absent from public Figshare v1 source; 24 enrolled in the companion study).
+- **Subjects:** 23 participants (`sub-01..sub-04`, `sub-06..sub-24`; the release file numbered 05 was not converted, see above; 24 enrolled in the companion study).
 - **Sessions:** 0 BIDS sessions.
 - **Recordings:** 92 SNIRF files (4 runs per participant: `task-nirs_run-01` through `task-nirs_run-04`, corresponding to conditions `11`, `12`, `13`, `14`; total duration 0.4371 h).
 - **Sampling rate:** 10.2041 Hz across all 92 SNIRF recordings (`17.105 s` averaged response per recording; `channels.tsv` labels the unit `M`, mol/L; the source export does not state a unit and values are of order `1e-6`).
 - Sidecars declare `RecordingType: epoched` with `EpochLength` equal to the length of the averaged response; the events file marks the stimulus onset inside the averaged window as stored in the source.
 - Upstream file names carry a participant number followed by initials (for example `<nn><initials>.txt`); only the number is used here (`sub-<nn>`).
+
+## Conditions and summary table
+- `run-01` to `run-04` (`trial_type` `cond_11` to `cond_14`) are the source's condition codes 11 to 14. The paper describes four blocks at cuff pressures of 0, 150, 250 and 350 mmHg, but the release does not state which code is which pressure, so no mapping is given here.
+- The `participants.tsv` values are the HbO values of the release table `jasp_data_hbo_final_4mainchannel_max.csv`. That table has no row for participant 4 (`sub-04` is `n/a`); its row for participant 5 is not included because that recording was not converted.
 
 ## Conversion
 Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling.
@@ -44,7 +48,7 @@ Written informed consent was obtained from all participants before the study, an
 
 ## Licence and ethics status
 - Licence recorded for this deposit: CC-BY-4.0 (see `LICENSE`).
-- Ethics approvals recorded in `dataset_description.json`: Written informed consent was obtained from all participants before the study, and ethical approval for this experiment was granted by the Ethics Committee of Wuhan Sports University (Approval No. 2023050). (`europepmc:PMC11115316` / `doi:10.1371/journal.pone.0303983`).
+- Ethics approvals recorded in `dataset_description.json`: Written informed consent was obtained from all participants before the study, and ethical approval for this experiment was granted by the Ethics Committee of Wuhan Sports University (Approval No. 2023050). (quoted from `doi:10.1371/journal.pone.0303983`).
 
 ## Directory layout
 ```text
@@ -57,7 +61,7 @@ Written informed consent was obtained from all participants before the study, an
   metadata.json
 CHANGES
 LICENSE
-README
+README.md
 dataset_description.json
 participants.json
 participants.tsv
@@ -67,7 +71,7 @@ derivatives/
     dataset_description.json
     report.html
     summary.json
-sub-01..sub-04/, sub-06..sub-24/ (23 participants; sub-05 absent in upstream release)
+sub-01..sub-04/, sub-06..sub-24/ (23 participants; upstream file 05 not converted)
   nirs/
     sub-*_coordsystem.json
     sub-*_optodes.tsv
